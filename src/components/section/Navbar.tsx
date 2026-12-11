@@ -10,7 +10,7 @@ const NavLink = [
   { name: "About me", path: "/#about" },
   { name: "Services", path: "/#services" },
   { name: "My work", path: "/#work" },
-  { name: "Testimonials", path: "/#testimonials" },
+  // { name: "Testimonials", path: "/#testimonials" },
 ];
 
 export default function Navbar() {
