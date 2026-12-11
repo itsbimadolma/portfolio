@@ -15,8 +15,8 @@ export default function Home() {
       <Services />
       <hr className="w-48 mx-auto border-gray-200 dark:border-zinc-800 my-10" />
       <Work />
-      <hr className="w-48 mx-auto border-gray-200 dark:border-zinc-800 my-10" />
-      <Testimonials />
+      {/* <hr className="w-48 mx-auto border-gray-200 dark:border-zinc-800 my-10" />
+      <Testimonials /> */}
       <hr className="w-48 mx-auto border-gray-200 dark:border-zinc-800 my-10" />
       <Contact />
     </div>
