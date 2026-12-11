@@ -15,7 +15,7 @@ export default function Hero() {
         Hi! I'm Bima Dolma Lama <span className="text-base">👋</span>
       </p>
       <h1 className="text-5xl md:text-6xl lg:text-7xl font-serif text-gray-900 dark:text-white mb-6 leading-tight max-w-4xl mx-auto z-10 tracking-tight">
-        frontend web developer<br /> based in Kathmandu.
+        Frontend Web Developer<br /> based in Kathmandu.
       </h1>
       <p className="text-gray-500 dark:text-gray-400 mb-8 max-w-2xl mx-auto leading-relaxed text-lg z-10">
         I am a frontend developer from Kathmandu, Nepal with 3 years of experience in multiple companies like F1Soft International, Leapfrog Technology and Web Experts Nepal.
