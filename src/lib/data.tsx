@@ -54,36 +54,36 @@ export const services: Service[] = [
 export const projects = [
   {
     id: 1,
-    title: "E-Commerce Platform",
-    cover: "/Projects/Ecommerces.png",
+    title: "Auto Workshop Management System",
+    cover: "/Projects/auto workshop.png",
     category: "Web Application",
-    description: "A full-featured e-commerce platform built with modern web technologies. It includes user authentication, product search and filtering, a shopping cart, and secure checkout integration. Designed with a mobile-first approach to ensure a seamless shopping experience across all devices.",
-    technologies: ["React", "Next.js", "Tailwind CSS", "Stripe"],
+    description: "Developed a web-based Auto Workshop Management System to simplify and streamline daily workshop operations. The application includes customer and admin functionalities for managing customer records, vehicle registration, repair and service status tracking, invoice generation, and service notifications. It also maintains organized records of users, vehicles, services, and payments to improve workshop management and record-keeping.",
+    technologies: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
     image: "bg-gradient-to-tr from-gray-200 to-gray-300 dark:from-zinc-800 dark:to-zinc-900",
     liveUrl: "#",
-    githubUrl: "#"
+    githubUrl: "https://github.com/itsbimadolma/auto-workshop-management-system"
   },
   {
     id: 2,
-    title: "SaaS Dashboard",
-    cover: "/Projects/Dashboard.png",
-    category: "UI/UX Design",
-    description: "An intuitive and interactive dashboard for a SaaS product. Features include real-time data visualization, customizable widgets, and comprehensive analytics reporting. The UI is clean, modern, and highly responsive.",
-    technologies: ["React", "Recharts", "Framer Motion", "Tailwind CSS"],
+    title: "Weather Forecast",
+    cover: "/Projects/weather.png",
+    category: "Web Application",
+    description: "Developed a responsive Weather Forecast App that allows users to check real-time weather information for different locations. Integrated a weather API to fetch and display essential details, including temperature, humidity, and current weather conditions, through a clean and user-friendly interface.",
+    technologies: ["HTML", "CSS", "JavaScript", "API"],
     image: "bg-gradient-to-tr from-blue-100 to-indigo-100 dark:from-blue-900/40 dark:to-indigo-900/40",
-    liveUrl: "#",
-    githubUrl: "#"
+    liveUrl: "https://weatherapp-olive-sigma.vercel.app/",
+    githubUrl: "https://github.com/itsbimadolma/Weather-App"
   },
   {
     id: 3,
-    title: "Social Media App",
-    cover: "/Projects/Message.png",
-    category: "Mobile App",
-    description: "A cross-platform mobile application focused on connecting people through shared interests. Features include real-time messaging, photo sharing, user profiles, and an algorithmic feed.",
-    technologies: ["React Native", "Firebase", "Redux"],
+    title: "To-Do File",
+    cover: "/Projects/todo.png",
+    category: "Web Application",
+    description: "Developed a responsive To-Do List application that allows users to create, organize, and manage daily tasks efficiently. Implemented interactive features to add, edit, delete, and track tasks through a simple and user-friendly interface.",
+    technologies: ["HTML", "CSS", "JavaScript", "API"],
     image: "bg-gradient-to-tr from-rose-100 to-pink-100 dark:from-rose-900/40 dark:to-pink-900/40",
-    liveUrl: "#",
-    githubUrl: "#"
+    liveUrl: "https://todofile.vercel.app/",
+    githubUrl: "https://github.com/itsbimadolma/To-Do-File"
   },
   {
     id: 4,
@@ -93,62 +93,62 @@ export const projects = [
     description: "A personal portfolio website for a creative professional. Features smooth scrolling, parallax effects, and a custom content management system for easy updates. Optimized for SEO and performance.",
     technologies: ["Next.js", "Tailwind CSS", "Framer Motion"],
     image: "bg-gradient-to-tr from-emerald-100 to-teal-100 dark:from-emerald-900/40 dark:to-teal-900/40",
-    liveUrl: "#",
-    githubUrl: "#"
+    liveUrl: "https://portfolioviewsite123.vercel.app/",
+    githubUrl: "https://github.com/itsbimadolma/Portfolioweb"
   },
-  {
-    id: 5,
-    title: "Real Estate Platform",
-    cover: "/Projects/Real-Esate.png",
-    category: "Web Application",
-    description: "A platform for buying, selling, and renting properties. Features include advanced filtering, interactive maps, and virtual tours.",
-    technologies: ["Next.js", "Tailwind CSS", "Mapbox", "Prisma"],
-    image: "bg-gradient-to-tr from-amber-100 to-orange-100 dark:from-amber-900/40 dark:to-orange-900/40",
-    liveUrl: "#",
-    githubUrl: "#"
-  },
-  {
-    id: 6,
-    title: "Task Management App",
-    cover: "/Projects/Task-manager.png",
-    category: "SaaS",
-    description: "A collaborative task management tool for remote teams. Features real-time updates, kanban boards, and integration with popular calendar apps.",
-    technologies: ["React", "Node.js", "Socket.io", "MongoDB"],
-    image: "bg-gradient-to-tr from-cyan-100 to-blue-100 dark:from-cyan-900/40 dark:to-blue-900/40",
-    liveUrl: "#",
-    githubUrl: "#"
-  },
-  {
-    id: 7,
-    title: "Fitness Tracking Dashboard",
-    cover: "/Projects/Fitness-tracker.png",
-    category: "Web Application",
-    description: "A comprehensive dashboard for tracking workouts, nutrition, and personal health metrics. Includes progress charts and goal setting.",
-    technologies: ["Vue.js", "Tailwind CSS", "Chart.js"],
-    image: "bg-gradient-to-tr from-lime-100 to-green-100 dark:from-lime-900/40 dark:to-green-900/40",
-    liveUrl: "#",
-    githubUrl: "#"
-  },
-  {
-    id: 8,
-    title: "Recipe Sharing Network",
-    cover: "/Projects/Recipce-Share.png",
-    category: "Social Platform",
-    description: "A community-driven platform for sharing and discovering recipes. Users can save favorites, create meal plans, and review recipes.",
-    technologies: ["React", "GraphQL", "Tailwind CSS", "AWS"],
-    image: "bg-gradient-to-tr from-red-100 to-rose-100 dark:from-red-900/40 dark:to-rose-900/40",
-    liveUrl: "#",
-    githubUrl: "#"
-  },
-  {
-    id: 9,
-    title: "Crypto Portfolio Tracker",
-    cover: "/Projects/crypto-protfolio.png",
-    category: "Fintech",
-    description: "A secure app to track cryptocurrency investments. Features live price updates, portfolio analytics, and profit/loss reporting.",
-    technologies: ["React", "TypeScript", "Tailwind CSS", "CoinGecko API"],
-    image: "bg-gradient-to-tr from-violet-100 to-fuchsia-100 dark:from-violet-900/40 dark:to-fuchsia-900/40",
-    liveUrl: "#",
-    githubUrl: "#"
-  }
+  // {
+  //   id: 5,
+  //   title: "Real Estate Platform",
+  //   cover: "/Projects/Real-Esate.png",
+  //   category: "Web Application",
+  //   description: "A platform for buying, selling, and renting properties. Features include advanced filtering, interactive maps, and virtual tours.",
+  //   technologies: ["Next.js", "Tailwind CSS", "Mapbox", "Prisma"],
+  //   image: "bg-gradient-to-tr from-amber-100 to-orange-100 dark:from-amber-900/40 dark:to-orange-900/40",
+  //   liveUrl: "#",
+  //   githubUrl: "#"
+  // },
+  // {
+  //   id: 6,
+  //   title: "Task Management App",
+  //   cover: "/Projects/Task-manager.png",
+  //   category: "SaaS",
+  //   description: "A collaborative task management tool for remote teams. Features real-time updates, kanban boards, and integration with popular calendar apps.",
+  //   technologies: ["React", "Node.js", "Socket.io", "MongoDB"],
+  //   image: "bg-gradient-to-tr from-cyan-100 to-blue-100 dark:from-cyan-900/40 dark:to-blue-900/40",
+  //   liveUrl: "#",
+  //   githubUrl: "#"
+  // },
+  // {
+  //   id: 7,
+  //   title: "Fitness Tracking Dashboard",
+  //   cover: "/Projects/Fitness-tracker.png",
+  //   category: "Web Application",
+  //   description: "A comprehensive dashboard for tracking workouts, nutrition, and personal health metrics. Includes progress charts and goal setting.",
+  //   technologies: ["Vue.js", "Tailwind CSS", "Chart.js"],
+  //   image: "bg-gradient-to-tr from-lime-100 to-green-100 dark:from-lime-900/40 dark:to-green-900/40",
+  //   liveUrl: "#",
+  //   githubUrl: "#"
+  // },
+  // {
+  //   id: 8,
+  //   title: "Recipe Sharing Network",
+  //   cover: "/Projects/Recipce-Share.png",
+  //   category: "Social Platform",
+  //   description: "A community-driven platform for sharing and discovering recipes. Users can save favorites, create meal plans, and review recipes.",
+  //   technologies: ["React", "GraphQL", "Tailwind CSS", "AWS"],
+  //   image: "bg-gradient-to-tr from-red-100 to-rose-100 dark:from-red-900/40 dark:to-rose-900/40",
+  //   liveUrl: "#",
+  //   githubUrl: "#"
+  // },
+  // {
+  //   id: 9,
+  //   title: "Crypto Portfolio Tracker",
+  //   cover: "/Projects/crypto-protfolio.png",
+  //   category: "Fintech",
+  //   description: "A secure app to track cryptocurrency investments. Features live price updates, portfolio analytics, and profit/loss reporting.",
+  //   technologies: ["React", "TypeScript", "Tailwind CSS", "CoinGecko API"],
+  //   image: "bg-gradient-to-tr from-violet-100 to-fuchsia-100 dark:from-violet-900/40 dark:to-fuchsia-900/40",
+  //   liveUrl: "#",
+  //   githubUrl: "#"
+  // }
 ];

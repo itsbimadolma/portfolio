@@ -9,11 +9,11 @@ export default function Footer() {
   return (
     <footer className="w-full bg-white dark:bg-zinc-950 border-t border-gray-100 dark:border-zinc-800 mt-auto py-12 px-6">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-        
+
         {/* Brand / Logo */}
         <div className="flex flex-col items-center md:items-start text-center md:text-left">
-          <a 
-            href="#" 
+          <a
+            href="#"
             onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}
             className="text-3xl font-serif font-bold text-gray-900 dark:text-white mb-2 inline-block hover:opacity-80 transition-opacity"
           >
@@ -32,7 +32,7 @@ export default function Footer() {
             { name: "Services", href: "#services" },
             { name: "Work", href: "#work" }
           ].map((link) => (
-            <motion.a 
+            <motion.a
               key={link.name}
               href={link.href}
               whileHover={{ scale: 1.05 }}
@@ -47,10 +47,9 @@ export default function Footer() {
         {/* Social Links */}
         <div className="flex items-center gap-4">
           {[
-            { icon: Code2, href: "#", label: "Github" },
-            { icon: Briefcase, href: "#", label: "LinkedIn" },
-            { icon: AtSign, href: "#", label: "Twitter" },
-            { icon: Mail, href: "#contact", label: "Email" }
+            { icon: Code2, href: "https://github.com/itsbimadolma", label: "Github" },
+            { icon: Briefcase, href: "https://www.linkedin.com/in/bimadolmalama/", label: "LinkedIn" },
+            // { icon: Mail, href: "mailto:test@gmail.com", label: "Email" }
           ].map((social, index) => {
             const Icon = social.icon;
             return (

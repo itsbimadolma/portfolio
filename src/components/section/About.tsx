@@ -9,22 +9,22 @@ export default function About() {
       </div>
       <div className="flex flex-col md:flex-row gap-12 items-start">
         <div className="w-full md:w-1/3 aspect-[3/4] bg-gray-100 dark:bg-zinc-900 rounded-3xl overflow-hidden relative shadow-sm">
-          <img src="/About.jpg" alt="Bima Dolma Lama" className="w-full h-full object-cover" />
+          <img src="/About.jpeg" alt="Bima Dolma Lama" className="w-full h-full object-cover" />
         </div>
         <div className="w-full md:w-2/3">
           <p className="text-gray-600 dark:text-gray-300 mb-10 leading-relaxed text-lg">
-            I am an experienced Frontend Developer with over a decade of professional expertise in the field. Throughout my career, I have had the privilege of collaborating with prestigious organizations, contributing to their success and growth.
+            I am interested in front-end development and have a basic understanding of HTML, CSS, JavaScript, and React. I enjoy creating responsive, user-friendly websites and am eager to improve my skills and gain practical experience in front-end development.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
             <div className="border border-gray-100 dark:border-zinc-800 rounded-2xl p-6 hover:shadow-sm dark:hover:shadow-md transition duration-300 bg-white dark:bg-zinc-900/50">
               <Code2 className="mb-4 text-gray-700 dark:text-gray-300" size={24} />
               <h3 className="font-semibold mb-2 text-gray-900 dark:text-white text-lg">Languages</h3>
-              <p className="text-sm text-gray-500 dark:text-gray-400">HTML, CSS, JavaScript React Js, Next Js</p>
+              <p className="text-sm text-gray-500 dark:text-gray-400">HTML, CSS, JavaScript React Js</p>
             </div>
             <div className="border border-gray-100 dark:border-zinc-800 rounded-2xl p-6 hover:shadow-sm dark:hover:shadow-md transition duration-300 bg-white dark:bg-zinc-900/50">
               <GraduationCap className="mb-4 text-gray-700 dark:text-gray-300" size={24} />
               <h3 className="font-semibold mb-2 text-gray-900 dark:text-white text-lg">Education</h3>
-              <p className="text-sm text-gray-500 dark:text-gray-400">B.Tech in Computer Science</p>
+              <p className="text-sm text-gray-500 dark:text-gray-400">BIT</p>
             </div>
             <div className="border border-gray-100 dark:border-zinc-800 rounded-2xl p-6 hover:shadow-sm dark:hover:shadow-md transition duration-300 bg-white dark:bg-zinc-900/50">
               <Briefcase className="mb-4 text-gray-700 dark:text-gray-300" size={24} />

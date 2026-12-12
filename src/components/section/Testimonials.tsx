@@ -2,7 +2,7 @@ import { Quote, User } from "lucide-react";
 
 const testimonials = [
   {
-    name: "Sarah Johnson",
+    name: "Jamin Tamang",
     role: "CEO at TechFlow",
     text: "Bima is an exceptional frontend developer. She transformed our vision into a stunning reality with an incredible eye for detail.",
   },
