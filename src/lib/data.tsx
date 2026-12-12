@@ -91,7 +91,7 @@ export const projects = [
     cover: "/Projects/Portfolio.png",
     category: "Web Design",
     description: "A personal portfolio website for a creative professional. Features smooth scrolling, parallax effects, and a custom content management system for easy updates. Optimized for SEO and performance.",
-    technologies: ["Next.js", "Tailwind CSS", "Framer Motion"],
+    technologies: ["HTML", "CSS", "JavaScript"],
     image: "bg-gradient-to-tr from-emerald-100 to-teal-100 dark:from-emerald-900/40 dark:to-teal-900/40",
     liveUrl: "https://portfolioviewsite123.vercel.app/",
     githubUrl: "https://github.com/itsbimadolma/Portfolioweb"
